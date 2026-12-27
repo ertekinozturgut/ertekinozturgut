@@ -9,6 +9,23 @@ I lead the Next-Generation Digital Solutions unit at Toyota Türkiye. My team li
 
 The line above stops at the Ö on purpose. On a Toyota line, anyone who sees a problem can pull the andon cord, and the work waits until the cause is found. I try to build software the same way.
 
+## What I build with
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg">
+  <img src="./assets/tools-light.svg" width="100%" alt="Five feeder lines merge into one. Backend: C# and .NET, ASP.NET Core, SQL Server. CRM: Dynamics CRM, Power Platform, REST, SOAP. AI agents: MCP, Copilot Studio, n8n. Front end: TypeScript, React, Flutter. Delivery: Azure DevOps, CodeQL, Docker.">
+</picture>
+</p>
+
+| Line | In practice | See it in |
+| --- | --- | --- |
+| **Backend** | .NET 10 services, background jobs, API design, encrypted credential storage | [VideoAtlas](https://github.com/ertekinozturgut/ai-powered-video-player) |
+| **CRM** | Dynamics CRM integrations, a central API layer in place of scattered legacy ones | Toyota Türkiye |
+| **AI agents** | Multi-agent handoffs, retrieval with sources, tools exposed to agents | [agent-squad](https://github.com/ertekinozturgut/agent-squad), KAI |
+| **Front end** | React and Next.js panels, typed n8n nodes | [video-motion-generator-app](https://github.com/ertekinozturgut/video-motion-generator-app) |
+| **Delivery** | Architecture tests, mutation testing, CodeQL rules, AI review in CI | [agent-squad](https://github.com/ertekinozturgut/agent-squad), [ai-sdlc-example](https://github.com/ertekinozturgut/ai-sdlc-example) |
+
 ## At Toyota Türkiye
 
 **HR chatbot.** The company's first AI system in production. I managed it from requirements to go-live.
