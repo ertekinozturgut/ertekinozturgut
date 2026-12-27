@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
-  <img src="./assets/name-light.svg" width="100%" alt="Ertekin Özturgut, drawn as a production line. The line stops at the Ö, its two dots turn red, then green, and the line runs on.">
+  <source media="(prefers-color-scheme: dark)" srcset="./name-dark.svg">
+  <img src="./name-light.svg" width="100%" alt="Ertekin Özturgut, drawn as a production line. The line stops at the Ö, its two dots turn red, then green, and the line runs on.">
 </picture>
 </p>
 
@@ -13,8 +13,8 @@ The line above stops at the Ö on purpose. On a Toyota line, anyone who sees a p
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg">
-  <img src="./assets/tools-light.svg" width="100%" alt="Five feeder lines merge into one. Backend: C# and .NET, ASP.NET Core, SQL Server. CRM: Dynamics CRM, Power Platform, REST, SOAP. AI agents: MCP, Copilot Studio, n8n. Front end: TypeScript, React, Flutter. Delivery: Azure DevOps, CodeQL, Docker.">
+  <source media="(prefers-color-scheme: dark)" srcset="./tools-dark.svg">
+  <img src="./tools-light.svg" width="100%" alt="Five feeder lines merge into one. Backend: C# and .NET, ASP.NET Core, SQL Server. CRM: Dynamics CRM, Power Platform, REST, SOAP. AI agents: MCP, Copilot Studio, n8n. Front end: TypeScript, React, Flutter. Delivery: Azure DevOps, CodeQL, Docker.">
 </picture>
 </p>
 
