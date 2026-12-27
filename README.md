@@ -1,26 +1,40 @@
-# Ertekin Özturgut
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
+  <img src="./assets/name-light.svg" width="100%" alt="Ertekin Özturgut, drawn as a production line. The line stops at the Ö, its two dots turn red, then green, and the line runs on.">
+</picture>
+</p>
 
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fertekinozturgut%2Fertekinozturgut&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=Profile+Views&edge_flat=false)](https://hits.seeyoufarm.com)
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-1da1f2?labelColor=1da1f2&logo=twitter&logoColor=white&link=https://twitter.com/ErtekinOzturgut)](https://twitter.com/ErtekinOzturgut)
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/ertekin-ozturgut/)
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-purple?logo=instagram&logoColor=white&link=https://instagram.com/ertekinozturgut/)](https://www.instagram.com/ertekinozturgut)
-[![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:ertekinozturgut@gmail.com)
+I lead the Next-Generation Digital Solutions unit at Toyota Türkiye. My team listens to problems in the field and puts AI to work on the ones worth solving. Before AI, it was CRM, integrations and a lot of .NET.
 
-[![Github](https://img.shields.io/github/followers/ertekinozturgut?label=Follow&style=social)](https://github.com/ertekinozturgut)
+The line above stops at the Ö on purpose. On a Toyota line, anyone who sees a problem can pull the andon cord, and the work waits until the cause is found. I try to build software the same way.
 
-🔭 I’m currently working on .NET
+## At Toyota Türkiye
 
-🌱 I’m currently learning React, CI/CD and Docker
+**HR chatbot.** The company's first AI system in production. I managed it from requirements to go-live.
 
-💬 Talk to me about .NET, Flutter and DevOps
+**KAI.** An agent that knows 300+ past Kaizen projects, so a team with a problem can find who has already solved it.
 
+The code for these stays private. The repositories below are work I can show.
 
-### ⚙️ Tech Stack
+## Open source
 
-![Bootstrap](https://img.shields.io/badge/-C%23-05122A?style=flat-square&logo=C#&color=1e1e23) ![Bootstrap](https://img.shields.io/badge/-.NET-05122A?style=flat-square&logo=.NET&color=1e1e23) ![Bootstrap](https://img.shields.io/badge/-CSS3-05122A?style=flat-square&logo=CSS3&color=1e1e23) ![Bootstrap](https://img.shields.io/badge/-HTML5-05122A?style=flat-square&logo=HTML5&color=1e1e23) ![Bootstrap](https://img.shields.io/badge/-Javascript-05122A?style=flat-square&logo=Javascript&color=1e1e23) ![Bootstrap](https://img.shields.io/badge/-Jquery-05122A?style=flat-square&logo=Jquery&color=1e1e23) ![Bootstrap](https://img.shields.io/badge/-React-05122A?style=flat-square&logo=React&color=1e1e23) ![Bootstrap](https://img.shields.io/badge/-flutter-05122A?style=flat-square&logo=flutter&color=1e1e23) ![Bootstrap](https://img.shields.io/badge/-SQL-05122A?style=flat-square&logo=SQL&color=1e1e23) ![Bootstrap](https://img.shields.io/badge/-MySQL-05122A?style=flat-square&logo=MySQL&color=1e1e23) ![Bootstrap](https://img.shields.io/badge/-Microsoft%20SQL%20Server-05122A?style=flat-square&logo=Microsoft-SQL-Server&color=1e1e23) ![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat-square&logo=Bootstrap&color=1e1e23)
+**[n8n-nodes-azuredevops-advanced](https://github.com/ertekinozturgut/n8n-nodes-azuredevops-advanced)**<br>
+Azure DevOps inside n8n. One node, 10 resources, 40+ operations, from work items to pipelines.
 
-<div>
-  <img width="45%" align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ertekinozturgut&show_icons=true&locale=en&layout=compact" alt="ertekinozturgut" />
-  <img width="50%"  src="https://github-readme-streak-stats.herokuapp.com/?user=ertekinozturgut&" alt="ertekinozturgut" />
-</div>
+**[agent-squad](https://github.com/ertekinozturgut/agent-squad)**<br>
+Eight AI roles that hand work to each other, from analysis to security review. One task at a time, with a gate at each end. Built for .NET, with a [Strapi edition](https://github.com/ertekinozturgut/strapi-agent-squad).
 
+**[ai-sdlc-example](https://github.com/ertekinozturgut/ai-sdlc-example)**<br>
+A deliberately small task board surrounded by a complete AI-native delivery process, from intent to monitoring. The process is the product.
+
+**[VideoAtlas](https://github.com/ertekinozturgut/ai-powered-video-player)**<br>
+Ask a video a question and jump to the moment that answers it. Transcription can run on your own machine.
+
+## Writing
+
+- [n8n or Copilot Studio: Lego, or ready-made furniture?](https://www.linkedin.com/pulse/n8n-vs-copilot-studio-lego-mu-haz%C4%B1r-mobilya-m%C4%B1-ertekin-%C3%B6zturgut-dq8if/) (Turkish)
+- [What Copilot Studio's new agent structure gives, and what it takes away](https://www.linkedin.com/pulse/copilot-studio-yeni-agent-yap%C4%B1s%C4%B1-neler-kazand%C4%B1k-ertekin-%C3%B6zturgut-fgwrf/) (Turkish)
+- [Why I built an Azure DevOps node for n8n](https://www.linkedin.com/pulse/from-zero-azure-devops-automation-i-built-open-source-%C3%B6zturgut-np90f/)
+
+If you are moving AI from pilot to daily use, or rethinking CRM around it, [write to me on LinkedIn](https://www.linkedin.com/in/ertekin-ozturgut/).
