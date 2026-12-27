@@ -9,21 +9,7 @@ I lead the Next-Generation Digital Solutions unit at Toyota Türkiye. We take pr
 
 ## What I build with
 
-<p><img src="./assets/stack.svg" width="100%" alt="Seven lines merge into one. TypeScript: React, Next.js, n8n nodes, Supabase, Playwright. .NET: ASP.NET Core, EF Core, SQL Server, SignalR, Razor. Mobile: React Native, Expo, iOS, Android. AI: Azure OpenAI, Semantic Kernel, MCP, Azure AI Studio, RAG. Local LLM: Ollama, Qdrant, Whisper, Qwen, Docker. Automation: Copilot Studio, n8n, Hermes, Power Platform, Codex and Claude. Delivery: Azure DevOps, GitHub Actions, CodeQL, Stryker, ArchUnitNET."></p>
-
-## AI at Toyota Türkiye
-
-<p><img src="./assets/kaizen.svg" width="100%" alt="300+ Kaizen project videos are transcribed on-premise, analysed into KPI and PDCA summaries, and answered by KAI, a Copilot Studio agent."></p>
-
-| Project | What it does | My part |
-| --- | --- | --- |
-| **HR chatbot** | Toyota Türkiye's first AI system in production | Managed delivery from requirements to go-live |
-| **Kaizen Portal** | Turns 300+ project videos into searchable KPI and PDCA summaries, processed on-premise | Led the AI workstream |
-| **KAI** | Copilot Studio agent that finds past projects and reuses what they learned | Designed and developed |
-| **Lead routing for Lexus** | Reads an incoming lead, works out the intent and suggests a first route to the dealer consultant | Designed and built |
-| **Customer sentiment** | Classifies leads, surveys, calls and complaints | Mentored the work |
-
-This code stays private. The projects below are open.
+<p><img src="./assets/stack.svg" width="100%" alt="Seven lines merge into one. TypeScript: React, Next.js, n8n nodes, Supabase, Playwright. .NET: ASP.NET Core, EF Core, SQL Server, SignalR, Razor. Mobile: React Native, Expo, iOS, Android. AI: Azure OpenAI, Semantic Kernel, MCP, Azure AI Studio, RAG, Evaluation. Local LLM: Ollama, Qdrant, Whisper, Qwen, RAGFlow. Automation: Copilot Studio, n8n, Hermes, Power Platform, Codex and Claude. Delivery: Azure DevOps, GitHub Actions, CodeQL, Stryker, ArchUnitNET."></p>
 
 ## Projects, running
 
@@ -65,7 +51,7 @@ I kept rebuilding Azure DevOps calls by hand in n8n, so I wrote one TypeScript n
 
 <p><img src="./assets/switchyard.svg" width="100%" alt="A new task is switched to one of five lanes. Copilot Studio when users already live in Microsoft 365. n8n for many systems, custom logic and your own server. Codex and Claude schedules for recurring work that needs judgement. Hermes for a long job done by a team of agents. Zapier for two SaaS tools and one simple link."></p>
 
-- **Copilot Studio** runs KAI. I wrote about [what its new agent structure gives and takes away](https://www.linkedin.com/pulse/copilot-studio-yeni-agent-yap%C4%B1s%C4%B1-neler-kazand%C4%B1k-ertekin-%C3%B6zturgut-fgwrf/) (Turkish).
+- **Copilot Studio** is my pick when people already work in Teams and Microsoft 365. I wrote about [what its new agent structure gives and takes away](https://www.linkedin.com/pulse/copilot-studio-yeni-agent-yap%C4%B1s%C4%B1-neler-kazand%C4%B1k-ertekin-%C3%B6zturgut-fgwrf/) (Turkish).
 - **n8n** is where I go when a flow crosses many systems and needs its own logic, like the Azure DevOps node above.
 - **Codex and Claude schedules** are for recurring work that needs judgement, not just a trigger: a review, a check, a report.
 - **Hermes** runs my virtual software team: 12 agents, 100+ Kanban tasks, models from 4 providers. The main lesson: a crowd of agents can make the result worse, and process design matters more than headcount.
@@ -84,6 +70,10 @@ Some data should never leave the building, so I design for both from the start. 
 
 ## Mobile
 
-I work in React Native and Expo for iOS and Android. The latest is an iOS game with automated simulator tests.
+My current mobile work is a game, built in React Native for iOS and Android.
+
+<p><img src="./assets/mobile-game.svg" width="100%" alt="A Three.js scene, a React Native app and recorded voice lines become one game, shown running on a phone. A play test runs every level. A failed run goes back to build, a passed one goes to iOS and Android."></p>
+
+It is a React Native app around a Three.js world, with recorded voice-over. A script plays all 60 levels from start to finish, so a broken level shows up before a player finds it.
 
 If you are moving AI from pilot to daily use, [write to me on LinkedIn](https://www.linkedin.com/in/ertekin-ozturgut/).
